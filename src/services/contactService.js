@@ -45,14 +45,31 @@ export async function submitContactMessage({ name, email, message }) {
 
     if (error) {
       console.error("Supabase insert error:", error);
-      throw new Error(error.message || "خطا در ثبت پیام در پایگاه داده");
-    }
+      const isNetworkError =
+        typeof error.message === "string" &&
+        /failed to fetch|networkerror|load failed/i.test(error.message);
 
-    return {
-      success: true,
-      message: "پیام شما با موفقیت ارسال شد!",
-      data: data?.[0] ? normalizeMessage(data[0]) : null,
-    };
+      if (!isNetworkError) {
+        throw new Error(error.message || "خطا در ثبت پیام در پایگاه داده");
+      }
+
+      // در صورت خطای شبکه در محیط لوکال، تلاش برای ارسال به سرور Express
+      const isLocalhost =
+        typeof window !== "undefined" &&
+        /^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname);
+
+      if (!isLocalhost) {
+        throw new Error(
+          "Network error: Unable to reach the server. Please check your internet connection and try again."
+        );
+      }
+    } else {
+      return {
+        success: true,
+        message: "پیام شما با موفقیت ارسال شد!",
+        data: data?.[0] ? normalizeMessage(data[0]) : null,
+      };
+    }
   }
 
   // در غیر این صورت استفاده از سرور Express به عنوان فال‌بک

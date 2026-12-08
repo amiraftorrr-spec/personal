@@ -1,5 +1,9 @@
 {
   "rewrites": [
+    {
+      "source": "/supabase-proxy/:path*",
+      "destination": "https://hmhnjoubjgikjsjzfvbh.supabase.co/:path*"
+    },
     { "source": "/(.*)", "destination": "/index.html" }
   ],
   "headers": [

@@ -45,7 +45,7 @@ const projects = [
     tag: "Digital Studio",
     description: "A modern digital agency and studio website for branding, web development, and digital marketing.",
     image: "/wexun.webp",
-    link: "https://wexun.vercel.app",
+    link: "https://wexun.ir",
   },
   {
     id: 6,
@@ -70,6 +70,22 @@ const projects = [
     description: "A fast and responsive online image converter to transform any image format into lightweight WebP in seconds.",
     image: "/webptor.webp",
     link: "https://webptor.vercel.app/",
+  },
+  {
+    id: 9,
+    title: "Varen Company",
+    tag: "Architecture & Construction",
+    description: "An architectural design, construction, and luxury renovation company website for residential, commercial, and villa projects.",
+    image: "/varen.webp",
+    link: "https://varenbuild.ir",
+  },
+  {
+    id: 10,
+    title: "Amir Smoke",
+    tag: "E-Commerce",
+    description: "An online store for luxury hookahs, collector lighters, original tobacco, and smoking accessories.",
+    image: "/amirsmoke.webp",
+    link: "https://amirsm.ir",
   },
 ];
 

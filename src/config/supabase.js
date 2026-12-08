@@ -16,8 +16,14 @@ export const isSupabaseConfigured = Boolean(
     supabaseUrl !== "https://your-project-id.supabase.co"
 );
 
+// استفاده از پراکسی هم‌دامنه در مرورگر برای دور زدن محدودیت‌های شبکه و CORS روی supabase.co
+const clientUrl =
+  typeof window !== "undefined" && window.location?.origin
+    ? `${window.location.origin}/supabase-proxy`
+    : supabaseUrl;
+
 export const supabase = isSupabaseConfigured
-  ? createClient(supabaseUrl, supabaseAnonKey, {
+  ? createClient(clientUrl, supabaseAnonKey, {
       auth: {
         persistSession: true,
       },
