@@ -1,9 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
   <url>
     <loc>https://aftor.ir/</loc>
-    <lastmod>2026-10-18</lastmod>
-    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aftor.ir/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://aftor.ir/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aftor.ir/" />
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://aftor.ir/me.webp</image:loc>
+      <image:title>امیرعباس محمد علیخانی (amiraftor / aftor) - طراح سایت و برنامه‌نویس فرانت‌اند</image:title>
+      <image:caption>Portrait of Amirabbas Mohammad Alikhani (Amir Aftor / amiraftor), Iranian Web Designer and Frontend Developer</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://aftor.ir/contact.webp</image:loc>
+      <image:title>تماس با امیرعباس محمد علیخانی (amiraftor / aftor) - سفارش طراحی سایت</image:title>
+      <image:caption>Contact section visual for aftor Web Design and Frontend Development</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://aftor.ir/p3.webp</image:loc>
+      <image:title>Gaming Store — E-Commerce Website by amiraftor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aftor.ir/p2.webp</image:loc>
+      <image:title>Khajeh Nasiraldin Tousi School Website — طراحی سایت آموزشی توسط امیرعباس محمد علیخانی</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aftor.ir/p1.webp</image:loc>
+      <image:title>Webcam App — Browser Web App by amiraftor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aftor.ir/alo.webp</image:loc>
+      <image:title>Alo Zoghal — طراحی سایت فروشگاهی الو ذغال توسط aftor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aftor.ir/wexun.webp</image:loc>
+      <image:title>Wexun — Digital Agency Website by amiraftor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aftor.ir/tedlist.webp</image:loc>
+      <image:title>Tedlist — Productivity Web App by amiraftor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aftor.ir/poyan.webp</image:loc>
+      <image:title>Poyan Afzar — طراحی سایت پویان افزار توسط امیرعباس محمد علیخانی</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aftor.ir/webptor.webp</image:loc>
+      <image:title>Webptor — Online WebP Converter by amiraftor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aftor.ir/varen.webp</image:loc>
+      <image:title>Varen Company — طراحی سایت معماری و ساختمانی وارن توسط aftor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aftor.ir/amirsmoke.webp</image:loc>
+      <image:title>Amir Smoke — طراحی سایت فروشگاهی امیر اسموک توسط amiraftor</image:title>
+    </image:image>
   </url>
 </urlset>

@@ -123,8 +123,8 @@ export default function Footer() {
             <a
               href="https://t.me/amiraftor"
               target="_blank"
-              rel="noreferrer"
-              aria-label="Telegram Profile"
+              rel="noopener noreferrer"
+              aria-label="Telegram Profile of Amirabbas Mohammad Alikhani (@amiraftor)"
               className="cursor-hover w-11 h-11 flex items-center justify-center rounded-full border border-[#c8a96e]/40 text-[#c8a96e] transition-all duration-300 hover:bg-[#c8a96e] hover:text-[#111111] hover:shadow-[0_0_20px_#c8a96e66] active:scale-95"
             >
               <FaTelegramPlane />
@@ -132,8 +132,8 @@ export default function Footer() {
             <a
               href="https://instagram.com/amir.aftor"
               target="_blank"
-              rel="noreferrer"
-              aria-label="Instagram Profile"
+              rel="noopener noreferrer"
+              aria-label="Instagram Profile of Amirabbas Mohammad Alikhani (@amir.aftor)"
               className="cursor-hover w-11 h-11 flex items-center justify-center rounded-full border border-[#c8a96e]/40 text-[#c8a96e] transition-all duration-300 hover:bg-[#c8a96e] hover:text-[#111111] hover:shadow-[0_0_20px_#c8a96e66] active:scale-95"
             >
               <FaInstagram />
@@ -174,7 +174,7 @@ export default function Footer() {
           aria-label="نماد اعتماد الکترونیکی"
           className="flex items-center justify-center [&_img]:block [&_img]:h-auto [&_img]:max-h-32 [&_img]:max-w-[160px] [&_img]:w-auto [&_img]:object-contain"
           dangerouslySetInnerHTML={{
-            __html: `<a referrerpolicy='origin' target='_blank' href='https://trustseal.enamad.ir/?id=8599992&Code=rCXdJOzfMDp4cHqV1SeZgrZk3mDnO1EG'><img referrerpolicy='origin' src='https://trustseal.enamad.ir/logo.aspx?id=8599992&Code=rCXdJOzfMDp4cHqV1SeZgrZk3mDnO1EG' alt='' style='cursor:pointer' code='rCXdJOzfMDp4cHqV1SeZgrZk3mDnO1EG'></a>`,
+            __html: `<a referrerpolicy='origin' target='_blank' rel='noopener noreferrer' href='https://trustseal.enamad.ir/?id=8599992&Code=rCXdJOzfMDp4cHqV1SeZgrZk3mDnO1EG'><img referrerpolicy='origin' src='https://trustseal.enamad.ir/logo.aspx?id=8599992&Code=rCXdJOzfMDp4cHqV1SeZgrZk3mDnO1EG' alt='نماد اعتماد الکترونیکی امیرعباس محمد علیخانی - aftor' style='cursor:pointer' code='rCXdJOzfMDp4cHqV1SeZgrZk3mDnO1EG'></a>`,
           }}
         />
       </div>

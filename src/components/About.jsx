@@ -255,7 +255,7 @@ export default function About() {
             >
               <img
                 src="/me.webp"
-                alt="Amir Aftor - Frontend Developer Portfolio"
+                alt="Amirabbas Mohammad Alikhani (Amir Aftor / amiraftor) - طراح سایت و توسعه‌دهنده فرانت‌اند | Web Designer & Frontend Developer"
                 loading="lazy"
                 decoding="async"
                 width="320"

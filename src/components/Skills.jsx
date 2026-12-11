@@ -504,6 +504,7 @@ export default function ScrollSkill() {
       {/* ============ نسخه موبایل/تبلت - کارت‌های شیشه‌ای ============ */}
       <section
         ref={cardsSectionRef}
+        aria-label="Skills overview"
         className="block lg:hidden relative w-full py-20 sm:py-24 px-5 sm:px-8"
         style={{ backgroundColor: "#111111" }}
       >

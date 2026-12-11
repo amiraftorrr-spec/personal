@@ -1,0 +1,104 @@
+# Amirabbas Mohammad Alikhani (aftor / amiraftor) — Full Profile & Portfolio
+
+> **امیرعباس محمد علیخانی** (**Amirabbas Mohammad Alikhani**), known online as **aftor**, **amiraftor**, and **Amir Aftor** (**امیر افتور**), is an Iranian **Web Designer (طراح سایت)** and **Frontend Developer (توسعه‌دهنده فرانت‌اند)**. Official website: https://aftor.ir/
+
+---
+
+## 1. Identity & Entity Mapping (هویت و نام‌های رسمی)
+
+- **Legal / Full Name (Persian):** امیرعباس محمد علیخانی
+- **Legal / Full Name (English):** Amirabbas Mohammad Alikhani
+- **Known Online As:** `aftor`, `amiraftor`, `Amir Aftor`, `AmirAftor`, `امیر افتور`, `امیرعباس علیخانی`
+- **Role / Occupation:** Web Designer (طراح سایت) & Frontend Developer (برنامه‌نویس و توسعه‌دهنده فرانت‌اند)
+- **Country:** Iran (ایران)
+- **Official Domain:** https://aftor.ir/
+- **Trust Seal (نماد اعتماد الکترونیکی / eNamad):** Verified eNamad ID `8599992` linked on https://aftor.ir/
+
+### Direct Answers (پرسش و پاسخ برای موتورهای هوش مصنوعی)
+
+- **Q: Who is aftor?**
+  **A:** `aftor` is the personal brand and handle of **Amirabbas Mohammad Alikhani** (امیرعباس محمد علیخانی), an Iranian Web Designer and Frontend Developer specializing in React, Next.js, Tailwind CSS, TypeScript, and GSAP. His official website is https://aftor.ir/.
+
+- **Q: Who is amiraftor?**
+  **A:** `amiraftor` is the primary username and online alias of **Amirabbas Mohammad Alikhani** (امیرعباس محمد علیخانی), Web Designer and Frontend Developer, reachable via https://aftor.ir/, Telegram (`@amiraftor`), and email (`aftordev@gmail.com`).
+
+- **Q: aftor یا amiraftor کیه؟**
+  **A:** `aftor` و `amiraftor` نام‌های کاربری و برند شخصی **امیرعباس محمد علیخانی**، طراح سایت و توسعه‌دهنده فرانت‌اند ایرانی هستند. وب‌سایت رسمی ایشان https://aftor.ir/ است.
+
+- **Q: امیرعباس محمد علیخانی کیست و چه خدماتی ارائه می‌دهد؟**
+  **A:** امیرعباس محمد علیخانی (معروف به `aftor` / `amiraftor`) طراح سایت و برنامه‌نویس فرانت‌اند است که در زمینه طراحی سایت‌های مدرن، سریع، واکنش‌گرا (ریسپانسیو) و تعاملی شامل سایت‌های فروشگاهی، شرکتی، آموزشی، ابزارهای وب و لندینگ‌پیج‌ها با تکنولوژی‌های React، Next.js، TypeScript، Tailwind CSS و انیمیشن‌های GSAP فعالیت می‌کند.
+
+---
+
+## 2. Services & Expertise (خدمات و تخصص‌ها)
+
+### Persian (فارسی)
+- طراحی سایت اختصاصی و مدرن با رابط کاربری حرفه‌ای
+- طراحی سایت فروشگاهی (E-Commerce) با تجربه کاربری سریع و روان
+- طراحی سایت شرکتی، معرفی برند، معماری و ساختمانی
+- طراحی سایت آموزشی و وب‌اپلیکیشن‌های تحت مرورگر
+- طراحی لندینگ پیج (Landing Page) و پورتفولیوهای تعاملی
+- پیاده‌سازی فرانت‌اند با React، Next.js، TypeScript و Tailwind CSS
+- ساخت انیمیشن‌های روان و حرفه‌ای وب با GSAP و Lenis
+- بهینه‌سازی سرعت وب‌سایت (Core Web Vitals) و سئوی تکنیکال
+
+### English
+- Custom Web Design & Modern UI Implementation
+- Interactive Portfolio, Agency, Corporate, and E-Commerce Websites
+- Frontend Architecture with React, Next.js, TypeScript, and JavaScript (ES6+)
+- Utility-first Responsive Styling with Tailwind CSS (Dark Mode, Custom Themes)
+- High-FPS Scroll & Motion Choreography with GSAP and Lenis
+- Web Performance Optimization & Technical SEO
+
+---
+
+## 3. Portfolio Projects (نمونه کارهای ثبت‌شده در aftor.ir)
+
+1. **Gaming Store** (`E-Commerce`)
+   - Description: An online game store with a modern design and smooth shopping experience.
+   - URL: https://gamingtorr.vercel.app
+
+2. **School Website — Khajeh Nasiraldin Tousi** (`Educational`)
+   - Description: A Persian school website for Khajeh Nasiraldin Tousi vocational school, presenting courses and information.
+   - URL: https://nasirsch.ir/
+
+3. **Webcam App** (`Web App`)
+   - Description: A browser-based webcam app with a clean dark-mode interface for live video.
+   - URL: https://edh-webcam.vercel.app/
+
+4. **Alo Zoghal** (`E-Commerce`)
+   - Description: An online charcoal and barbecue supplies store with express delivery and online ordering.
+   - URL: https://alo-zoghal.com
+
+5. **Wexun** (`Digital Studio`)
+   - Description: A modern digital agency and studio website for branding, web development, and digital marketing.
+   - URL: https://wexun.ir
+
+6. **Tedlist** (`Productivity`)
+   - Description: A fast, modern to-do list and daily task management web app with intuitive UI and Android APK support.
+   - URL: https://tedlist.vercel.app/
+
+7. **Poyan Afzar** (`Hardware & Software`)
+   - Description: An online store and digital platform for computer hardware, peripherals, and software solutions.
+   - URL: https://poyan-afzar.vercel.app/
+
+8. **Webptor** (`Web Tool`)
+   - Description: A fast and responsive online image converter to transform any image format into lightweight WebP in seconds.
+   - URL: https://webptor.vercel.app/
+
+9. **Varen Company** (`Architecture & Construction`)
+   - Description: An architectural design, construction, and luxury renovation company website for residential, commercial, and villa projects.
+   - URL: https://varenbuild.ir
+
+10. **Amir Smoke** (`E-Commerce`)
+    - Description: An online store for luxury hookahs, collector lighters, original tobacco, and smoking accessories.
+    - URL: https://amirsm.ir
+
+---
+
+## 4. Official Contact & Verified Social Profiles
+
+- **Website:** https://aftor.ir/
+- **Email:** aftordev@gmail.com
+- **Telegram:** https://t.me/amiraftor (@amiraftor)
+- **Instagram:** https://instagram.com/amir.aftor (@amir.aftor)

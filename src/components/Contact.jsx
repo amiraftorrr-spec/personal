@@ -8,7 +8,6 @@ import {
   FaPaperPlane,
   FaCheckCircle,
 } from "react-icons/fa";
-import { submitContactMessage } from "../services/contactService";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -150,6 +149,7 @@ export default function Contact() {
     setError("");
 
     try {
+      const { submitContactMessage } = await import("../services/contactService");
       await submitContactMessage(values);
 
       setSent(true);
@@ -212,7 +212,7 @@ export default function Contact() {
             <img
               ref={imgRef}
               src="/contact.webp"
-              alt="Get in touch"
+              alt="Contact Amirabbas Mohammad Alikhani (amiraftor / aftor) — طراح سایت و توسعه‌دهنده فرانت‌اند"
               loading="lazy"
               decoding="async"
               className="absolute inset-0 w-full h-full object-cover"

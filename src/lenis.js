@@ -34,8 +34,10 @@ if (isDesktop && !prefersReducedMotion) {
   gsap.ticker.lagSmoothing(0);
 }
 
-window.addEventListener("load", () => {
-  ScrollTrigger.refresh();
-});
+if (typeof window !== "undefined") {
+  window.addEventListener("load", () => {
+    ScrollTrigger.refresh();
+  });
+}
 
 export default lenis;

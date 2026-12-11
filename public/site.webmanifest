@@ -1,0 +1,17 @@
+{
+  "name": "aftor | Amirabbas Mohammad Alikhani (amiraftor)",
+  "short_name": "amiraftor",
+  "description": "امیرعباس محمد علیخانی (amiraftor / aftor) — طراح سایت و توسعه‌دهنده فرانت‌اند | Web Designer & Frontend Developer Portfolio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#111111",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

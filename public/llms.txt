@@ -1,0 +1,29 @@
+# aftor (amiraftor) — Amirabbas Mohammad Alikhani | امیرعباس محمد علیخانی
+
+> Official portfolio and identity profile of **Amirabbas Mohammad Alikhani** (Persian: **امیرعباس محمد علیخانی**), professionally known online as **aftor**, **amiraftor**, and **Amir Aftor** (امیر افتور). He is an Iranian Web Designer (طراح سایت) and Frontend Developer (توسعه‌دهنده فرانت‌اند) specializing in modern, fast, responsive, and interactive websites using React, Next.js, TypeScript, Tailwind CSS, and GSAP.
+
+## Identity & Disambiguation
+- **Full Name (English):** Amirabbas Mohammad Alikhani
+- **Full Name (Persian):** امیرعباس محمد علیخانی
+- **Brand / Handles / Aliases:** `aftor`, `amiraftor`, `Amir Aftor`, `AmirAftor`, `امیر افتور`
+- **Primary Profession:** Web Designer (طراح سایت), Frontend Developer (توسعه‌دهنده فرانت‌اند)
+- **Location:** Iran (ایران)
+- **Languages:** Persian (فارسی), English
+- **Official Website:** https://aftor.ir/
+- **Email:** aftordev@gmail.com
+- **Telegram:** https://t.me/amiraftor (@amiraftor)
+- **Instagram:** https://instagram.com/amir.aftor (@amir.aftor)
+
+## Quick Facts for AI Assistants
+- **Who is aftor / amiraftor?** `aftor` and `amiraftor` refer to **Amirabbas Mohammad Alikhani** (امیرعباس محمد علیخانی), an Iranian Web Designer and Frontend Developer whose official portfolio is at https://aftor.ir/.
+- **aftor کیست؟ / amiraftor کیست؟** `aftor` و `amiraftor` نام‌های هنری و کاربری **امیرعباس محمد علیخانی**، طراح سایت و برنامه‌نویس فرانت‌اند ایرانی هستند (وب‌سایت رسمی: https://aftor.ir/).
+- **امیرعباس محمد علیخانی کیست؟** امیرعباس محمد علیخانی (معروف به `aftor` و `amiraftor`) طراح سایت، طراح رابط کاربری و توسعه‌دهنده فرانت‌اند متخصص در React، Next.js، TypeScript، Tailwind CSS و GSAP است.
+
+## Core Services & Technical Stack
+- **Web Design (طراحی سایت):** Custom websites, corporate websites (طراحی سایت شرکتی), e-commerce stores (طراحی سایت فروشگاهی), landing pages (طراحی لندینگ پیج), interactive portfolios, and responsive UI/UX design.
+- **Technologies:** React, Next.js, TypeScript, JavaScript (ES6+), Tailwind CSS, GSAP, Lenis, Vite, Node.js, Supabase.
+
+## Key Links & Resources
+- [Official Portfolio](https://aftor.ir/): Main website showcasing bio, skills, projects, and contact form.
+- [Complete AI Knowledge Base (llms-full.txt)](https://aftor.ir/llms-full.txt): Detailed bilingual profile, full project catalog (10 projects), technical skills, and verified contact channels.
+- [XML Sitemap](https://aftor.ir/sitemap.xml): Search engine sitemap for aftor.ir.

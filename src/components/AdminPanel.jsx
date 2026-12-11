@@ -44,6 +44,25 @@ export default function AdminPanel() {
   const [searchQuery, setSearchQuery] = useState("");
   const [filterType, setFilterType] = useState("all"); // 'all', 'unread', 'read'
 
+  // جلوگیری از ایندکس شدن صفحه ادمین توسط موتورهای جستجو
+  useEffect(() => {
+    const prevTitle = document.title;
+    const robotsMeta = document.querySelector('meta[name="robots"]');
+    const googlebotMeta = document.querySelector('meta[name="googlebot"]');
+    const prevRobots = robotsMeta?.getAttribute("content") || "";
+    const prevGooglebot = googlebotMeta?.getAttribute("content") || "";
+
+    document.title = "Admin Panel | amiraftor";
+    if (robotsMeta) robotsMeta.setAttribute("content", "noindex, nofollow");
+    if (googlebotMeta) googlebotMeta.setAttribute("content", "noindex, nofollow");
+
+    return () => {
+      document.title = prevTitle;
+      if (robotsMeta && prevRobots) robotsMeta.setAttribute("content", prevRobots);
+      if (googlebotMeta && prevGooglebot) googlebotMeta.setAttribute("content", prevGooglebot);
+    };
+  }, []);
+
   // بررسی ورود و دریافت پیام‌ها
   useEffect(() => {
     if (token) {

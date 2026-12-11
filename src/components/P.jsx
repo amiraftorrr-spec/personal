@@ -116,7 +116,7 @@ const ProjectCard = forwardRef(function ProjectCard({ project }, ref) {
       <div className="relative h-72 sm:h-80 w-full overflow-hidden">
         <img
           src={project.image}
-          alt={project.title}
+          alt={`${project.title} (${project.tag}) — Web Design & Frontend Project by Amirabbas Mohammad Alikhani (amiraftor / aftor)`}
           draggable={false}
           loading="lazy"
           decoding="async"
